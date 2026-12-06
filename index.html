@@ -47,6 +47,12 @@
   --display-tracking-xl: -0.045em;
 }
 </style>
+<style>
+  .ball3d-wrap { margin: 0; display: grid; justify-items: start; gap: 0.5rem; }
+  .ball3d { width: min(280px, 70vw); aspect-ratio: 1; cursor: grab; touch-action: pan-y; display: block; }
+  .ball3d.is-drag { cursor: grabbing; }
+  .ball3d-wrap figcaption { color: var(--p-muted); }
+</style>
 <!-- page CSS: photo crops, the icon panel inside the web cards -->
 <style>
   html { color-scheme: dark; }
@@ -582,6 +588,10 @@
             <li><span class="rows__name" data-en="Goal">Зорилго</span><span class="rows__value" data-en="Mongolia national team">Монголын шигшээ баг</span></li>
             <li><span class="rows__name" data-en="Strengths">Чанар</span><span class="rows__value" data-en="Teamwork, discipline">Багаар ажиллах, сахилга бат</span></li>
           </ul>
+          <figure class="ball3d-wrap">
+            <canvas class="ball3d" data-ball3d role="img" aria-label="Эргэлддэг 3D волейболын бөмбөг" data-en-label="A spinning 3D volleyball"></canvas>
+            <figcaption class="t-small" data-en="Drag the ball to spin it">Бөмбөгийг чирж эргүүлээрэй</figcaption>
+          </figure>
         </div>
         <div class="photo-pair span-6 start-7">
         <div class="frame frame--photo">
@@ -1070,5 +1080,6 @@
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/ball3d/ball3d.js"></script>
 </body>
 </html>
